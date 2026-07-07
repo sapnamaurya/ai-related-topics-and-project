@@ -1,0 +1,43 @@
+You: hi
+AI: Hello! How can I assist you today?
+You: i want to know about virat kohli
+AI: Virat Kohli is an Indian cricketer who is widely regarded as one of the best batsmen in the world. He was born on November 5, 1988, in Delhi, India. Kohli made his international debut for India in August 2008 and has since become one of the most successful and prolific batsmen in all formats of the game.
+
+Kohli is known for his aggressive batting style, impeccable technique, and ability to score runs consistently across formats. He has broken numerous records in his career and has won several awards for his performances on the field. Kohli has captained the Indian cricket team in all formats and is considered one of the greatest captains in Indian cricket history.
+
+Off the field, Kohli is known for his philanthropic efforts and business ventures. He is also a youth icon and has a massive fan following around the world. Overall, Virat Kohli is a cricketing superstar who has made a significant impact on the sport both on and off the field.
+You: name of my previous text
+AI: Your previous text was about wanting to know more about Virat Kohli.
+You: give me full text detail i am chatting with you
+AI: I'm sorry for any confusion, but as an AI assistant, I do not have the ability to retrieve the full text of our conversation. I can only provide responses based on your most recent inquiries. If there is something specific you would like to discuss or ask about, feel free to let me know.
+You: hello how can i assist today kisne kaha tah
+AI: I believe you are referring to the Hindi phrase "Hello, how can I assist you today?" which translates to "नमस्ते, आज मैं आपकी किस प्रकार सहायता कर सकता हूँ?" in Hindi. This phrase is commonly used by customer service representatives or assistants to offer help or support to someone. If you have any specific questions or need assistance with something, feel free to ask.
+You: hi
+AI: Hello! How can I assist you today?
+You: hi
+AI: Hello! How can I help you today?
+
+You: my name is sapna
+AI: Nice to meet you, Sapna! How can I assist you today?
+
+You: what is my name
+AI: Your name is Sapna.
+
+You: hi 
+AI: Hello! How can I help you today?
+
+You: what is my name
+AI: I'm sorry, but I don't have access to personal information like your name. How can I assist you with something else?
+
+You: exit
+AI: If you have any more questions in the future, feel free to ask. Goodbye!
+
+You: exit
+AI: If you have any more questions or need assistance in the future, feel free to ask. Have a great day! Goodbye!
+
+You: hi
+AI: Hello! How can I assist you today?
+
+You: who r u
+AI: I am a helpful assistant here to provide you with information and assistance. How can I help you today?
+

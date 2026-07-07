@@ -1,0 +1,83 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+*.env.local
+**/.env
+**/.env.*
+
+# Build output
+/dist
+/build
+**/dist
+**/build
+
+# Vite
+.vite
+**/.vite
+vite.svg
+
+# React/Cache
+.cache
+**/.cache
+.tmp
+**/.tmp
+.DS_Store
+Thumbs.db
+
+# Expo / React Native
+.expo
+.expo-shared
+**/.expo
+**/.expo-shared
+android/
+ios/
+# keep gradle caches out if present
+**/.gradle
+**/build/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Coverage
+coverage
+**/coverage
+
+# Misc
+*.pid
+*.seed
+*.tgz
+*.orig
+**/.eslintcache
+**/.parcel-cache
+**/.turbo
+**/.next
+.next
+
+# Git
+.git-credentials
+
+# Python
+venv/
+.venv/
+**/venv/
+**/.venv/
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
